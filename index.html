@@ -29,7 +29,7 @@
     <main>
       <article class="policy policy-zh" lang="zh-CN">
         <h1>栖记 Terria 隐私政策</h1>
-        <p class="updated">页面及鸿蒙章节更新日期：2026 年 10 月 25 日；iOS 条款更新日期：2026 年 10 月 20 日</p>
+        <p class="updated">鸿蒙章节更新日期：2026 年 10 月 25 日；iOS 条款更新日期：2026 年 12 月 3 日</p>
         <p>本页面分别说明栖记（Terria）iOS 与 HarmonyOS 版本的数据处理方式，包括邀请测试版本。请阅读与你使用的平台对应的条款；云同步、购买服务、权限和诊断功能存在平台差异。</p>
         <p><a href="#harmonyos-zh">阅读 HarmonyOS 版说明</a> · <a href="#ios-zh">阅读 iOS 版说明</a></p>
         <section id="harmonyos-zh" aria-labelledby="harmonyos-title-zh">
@@ -86,6 +86,13 @@
           <li>提醒时间、单位、外观、通知开关和其他应用偏好。</li>
         </ul>
         <p>这些信息用于在设备上展示、搜索、统计、生成提醒、生成报告、创建备份以及完成你主动发起的编辑或删除操作。</p>
+
+        <hr>
+
+        <h3>应用内建议与反馈</h3>
+        <p>如果你的版本已提供「建议与反馈」，你可以主动发送反馈类别、文字和选填的联系邮箱。应用同时发送 App 和系统版本。支持发送权益信息的版本也会附上提交当时的 Pro 权益、方案和订阅状态，供管理员排查反馈。此信息不包含 Apple 账号、交易编号或购买收据。我们使用这些信息处理反馈、排查问题和回复。支持查看反馈历史的版本会在设备钥匙串保存一项随机凭据，服务器保存其校验摘要，用于在同一设备上显示反馈及开发者回复。反馈和回复保存在栖记使用的阿里云服务器上，由处理反馈的管理员及经设备凭据验证的提交方访问。支持图片的版本可以选择上传图片随反馈发送，供处理反馈的管理员查看。管理员可以删除上传的图片。视频和其他文件可以自行通过邮件发送；App 不会代你发送邮件。邮件服务商按各自政策处理邮件和附件。请避免提交敏感信息。你可以通过下方联系方式请求删除反馈。</p>
+        <p>提交后，你可以在未结案的会话中继续发送文字和选取的图片。未发送的文字和图片会作为草稿保存在本机，方便你返回继续编辑或重试。发送反馈不会自动上传宠物档案、照料记录或相册中的其他内容。反馈对话及图片会保留用于处理和查阅。需要删除时，可通过下方邮箱提供反馈编号并提出请求。</p>
+        <p>如果你提交反馈并允许栖记发送系统通知，栖记服务器会把 Apple 提供的推送设备令牌与反馈凭据摘要关联，用于通过 Apple 推送通知服务提醒你查看新回复。通知只包含通用提示和反馈编号。你可以在系统设置中关闭栖记的通知。App 下次打开时会请求服务器删除对应的推送登记。</p>
 
         <hr>
 
@@ -156,7 +163,7 @@
           <li>不把宠物档案、照料记录或照片发送给第三方用于分析或广告。</li>
         </ul>
         <p>应用使用 Apple 提供的系统能力，例如 iCloud、照片选择器、相机、通知和系统分享面板。个人同步由你主动开启；你选择的文件分享目标会影响谁能够访问导出内容。</p>
-        <p>在提供自动检查更新的版本中，这项功能默认开启，你可以在设置中关闭。开启时，应用进入前台会在距上次成功检查至少 6 小时后，向 Apple 的公开应用信息接口查询栖记的 App Store 版本。一次检查失败时最多再重试两次；失败不会更新成功检查时间，因此后续进入前台可能再次发起检查。请求只指定应用的公开 App Store ID，不包含宠物档案、照料记录、照片或诊断信息；Apple 可能按其自身政策处理提供网络服务所需的技术信息，例如 IP 地址。检查失败时应用会继续正常运行，也不会将查询结果发送给栖记服务器。</p>
+        <p>在支持自动检查更新的 iOS 版本中，此功能默认开启，可在设置关闭。2.2 起，App 启动或回到前台并可展示提醒时会向 Apple 的公开接口查询版本，持续前台时每轮结束后约 10 分钟再查。进入后台或关闭功能后停止检查。此前采用 6 小时间隔的版本在回到前台且距上次成功查询至少 6 小时时检查。临时错误最多重试两次。请求使用公开 App Store ID，不含档案、记录、照片或诊断资料。Apple 可能按照其政策处理提供网络服务所需的技术信息（如 IP 地址）。检查失败时 App 继续运行，结果不会发送给栖记服务器。</p>
 
         <p>使用周报海报功能时，你可以主动下载所需字体。应用从 jsDelivr 下载字体，失败时可尝试 GitHub 的原始文件服务；请求不包含宠物档案、照料记录或照片。这些服务提供方可能按其自身政策处理传输所需的技术信息，例如 IP 地址。下载的字体缓存在应用本机空间，仅供应用使用，不安装为系统字体；你可以在周报海报页面删除已下载字体。</p>
 
@@ -197,7 +204,7 @@
 
       <article class="policy policy-en" lang="en">
         <h1>Terria Privacy Policy</h1>
-        <p class="updated">Page and HarmonyOS section updated: October 25, 2026; iOS terms updated: October 20, 2026</p>
+        <p class="updated">HarmonyOS section updated: October 25, 2026; iOS terms updated: December 3, 2026</p>
         <p>This page separately describes the data practices of Terria for iOS and HarmonyOS, including invitation test builds. Read the terms for your platform; cloud sync, purchases, permissions and diagnostics differ.</p>
         <p><a href="#harmonyos-en">HarmonyOS notice</a> · <a href="#ios-en">iOS notice</a></p>
         <section id="harmonyos-en" aria-labelledby="harmonyos-title-en">
@@ -254,6 +261,13 @@
           <li>reminder times, units, appearance, notification settings, and other preferences.</li>
         </ul>
         <p>Terria uses this information on your device to display, search, summarize, and maintain records; schedule local reminders; generate reports; create backups; and complete edits or deletions that you request.</p>
+
+        <hr>
+
+        <h3>In-App Suggestions and Feedback</h3>
+        <p>If your version of Terria offers Suggestions &amp; Feedback, you can send a category, a written message, and an optional contact email. The app also sends its version and your system version. Supported versions include your Pro access, plan, and subscription status at the time you submit feedback to help support staff investigate. This information does not include your Apple Account, transaction numbers, or purchase receipts. We use this information to handle feedback, investigate issues, and reply. Versions with feedback history store a random credential in the device’s keychain. The server stores a hash of that credential to show your feedback and developer replies on the same device. Feedback and replies are stored on Terria’s Alibaba Cloud server and are accessible to administrators handling feedback and to the person whose device credential matches the submission. Versions with image support let you attach photos to your feedback for the administrators handling it. Administrators can delete uploaded photos. You can send videos and other files yourself by email. Your email provider handles the message and its attachments under its own policy. Please leave out sensitive information. You can request deletion using the contact details below.</p>
+        <p>You can send follow-up messages and selected images in an open conversation. Unsent text and images are saved as drafts on your device so you can return to edit them or retry sending. Sending feedback does not automatically upload pet profiles, care records, or other items from your photo library. We retain the conversation and images for support and later reference. To request deletion, email us using the contact below and include your feedback reference.</p>
+        <p>If you submit feedback and allow Terria to send system notifications, Terria’s server links the device token provided by Apple to the hash of your feedback credential. Terria uses Apple Push Notification service to let you know when you receive a reply. The notification contains a generic message and your feedback reference. You can turn off notifications for Terria in system settings. The next time you open Terria, the app asks the server to remove the push registration.</p>
 
         <hr>
 
@@ -324,7 +338,7 @@
           <li>does not send pet profiles, care records, or photos to a third party for analytics or advertising.</li>
         </ul>
         <p>The app uses Apple system capabilities such as iCloud, the photo picker, camera, notifications, and the system sharing interface. Personal sync is opt-in. The file-sharing destinations you choose affect who can access exported content.</p>
-        <p>In versions that offer automatic update checks, this feature is on by default and can be turned off in Settings. While it is on, entering the foreground triggers a query to Apple’s public app-information service for Terria’s App Store version when at least six hours have passed since the last successful check. A failed check can be retried up to twice. Failure does not update the time of the last successful check, so a later foreground session may trigger another check. The request specifies only the app’s public App Store ID; it does not include pet profiles, care records, photos, or diagnostic information. Apple may process technical information needed to provide the network service, such as an IP address, under its own policy. A failed check does not interrupt the app, and the lookup result is not sent to a Terria server.</p>
+        <p>In iOS versions with automatic update checks, the feature is on by default and can be turned off in Settings. Starting with 2.2, Terria queries Apple’s public app information service when it opens or returns to the foreground and can present an update prompt. While Terria stays in the foreground, it checks again roughly 10 minutes after each round. Checks stop when the app goes into the background or the feature is turned off. Earlier versions that used a six-hour interval check on returning to the foreground when at least six hours have passed since the last successful check. Temporary failures can be retried up to twice. The request uses the public App Store ID and does not include profiles, records, photos, or diagnostics. Apple may process technical information such as IP addresses under its own policy. A failed check does not interrupt the app. Results are not sent to a Terria server.</p>
 
         <p>When using weekly posters, you can choose to download the required font. The app downloads it from jsDelivr and may try GitHub’s raw-file service if that fails. These requests do not include pet profiles, care records, or photos. The providers may process technical information needed for the transfer, such as an IP address, under their own policies. Downloaded fonts are cached in the app’s local storage for use within the app, not installed as system fonts. You can delete a downloaded font from the weekly poster screen.</p>
 
