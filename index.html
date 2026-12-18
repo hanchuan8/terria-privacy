@@ -29,7 +29,7 @@
     <main>
       <article class="policy policy-zh" lang="zh-CN">
         <h1>栖记 Terria 隐私政策</h1>
-        <p class="updated">鸿蒙章节更新日期：2026 年 10 月 25 日；iOS 条款更新日期：2026 年 12 月 18 日</p>
+        <p class="updated">鸿蒙章节更新日期：2026 年 10 月 25 日；iOS 条款更新日期：2026 年 12 月 17 日</p>
         <p>本页面分别说明栖记（Terria）iOS 与 HarmonyOS 版本的数据处理方式，包括邀请测试版本。请阅读与你使用的平台对应的条款；云同步、购买服务、权限和诊断功能存在平台差异。</p>
         <p><a href="#harmonyos-zh">阅读 HarmonyOS 版说明</a> · <a href="#ios-zh">阅读 iOS 版说明</a></p>
         <section id="harmonyos-zh" aria-labelledby="harmonyos-title-zh">
@@ -65,11 +65,7 @@
         <hr>
         <h2 id="ios-zh">iOS 版隐私说明（下方第 1—11 节）</h2>
         <p>栖记（Terria）是一款面向爬宠饲养者的本地数据优先 iOS 应用。本政策说明应用如何处理你创建的记录、照片、权限、导出文件及内购数据。下述 RevenueCat 处理仅适用于已接入该服务的版本（包括测试版本）；未接入的旧版本不会通过 RevenueCat 处理购买。</p>
-        <p>本机记录无需登录。个人 iCloud 同步由你主动开启，默认关闭。</p>
-        <h3>栖记账号与云备份（仅适用于提供此功能的 iOS 版本）</h3>
-        <p>使用本机功能不需要账号。Pro 用户可选择在「设置 → 栖记账号」使用 Apple 登录。首次成功登录会创建账号。栖记通过 Apple 验证登录授权、用户标识和签名交易以确认身份和权益，不要求姓名或邮箱。设备钥匙串保存登录凭据，服务器保存标识与交易绑定的摘要、会话摘要、登录时间及加密的授权令牌。会话最长 90 天，退出登录会结束会话。</p>
-        <p>登录不会自动开启备份。在「设置 → 数据管理 → 备份」主动开启后，栖记将宠物档案、照料和繁育记录、任务、环境记录、笔记、库存、收支账本及相关设置等通过 HTTPS 传至栖记在阿里云运行的服务器，供你恢复。备份可能包含照片标识，不含图片文件。备份内容由服务器压缩并加密保存，另存时间和记录数量等索引。首次开启时检查备份，其后距上次成功满 7 天在使用 App 时备份，保留最近 3 份。测试与正式备份分开保存。账号与备份数据仅用于提供和保护这项服务，不用于广告或跨 App 跟踪。</p>
-        <p>关闭备份、退出登录、卸载或 Pro 到期不会删除已有云备份。账号及备份保留至注销或相应备份被轮换。即使 Pro 已过期，你仍可登录并在「设置 → 栖记账号 → 注销栖记账号」确认删除账号、授权记录、购买绑定及全部栖记云备份。收到 Apple 有效的撤销授权或删除账号通知后，栖记也会清除此账号及备份。注销不删除本机、iCloud 或独立保存的文件，也不会取消 Apple 订阅。如需停止续费，请先选择「管理订阅」。</p>
+        <p>我们不要求注册或登录，也不运营用于集中保存你的宠物资料和照料记录的自建服务器。个人 iCloud 同步由你主动开启，默认关闭。</p>
 
         <hr>
 
@@ -104,7 +100,7 @@
         <h2>3. 本地存储与使用方式</h2>
         <p>当前版本的宠物档案、照料记录、环境数据、专业记录、耗材、照片和应用设置默认保存在你的设备本地应用空间中。若你在“设置 → 数据管理 → iCloud 同步”中主动开启个人同步，档案、记录与宠物当前头像缩略图会保存到当前 Apple 账户的 iCloud 私有数据库，以便在你的设备间同步；另行开启“同步照片”后，还会上传 App 保存的全部照片，包括记录附件、箱体与爬柜照片、裁切原图及首页背景。关闭同步开关不会自动删除已有云端副本。</p>
         <p>当前公开版本不提供共同照料空间。</p>
-        <p>应用会在本地使用这些信息来维护数据关系、生成趋势和统计、安排本地通知，以及生成 CSV、PDF、JSON 或 ZIP 文件。只有主动开启栖记云备份后，相关档案才会发送到栖记备份服务器。</p>
+        <p>应用会在本地使用这些信息来维护数据关系、生成趋势和统计、安排本地通知，以及生成 CSV、PDF、JSON 或 ZIP 文件。栖记不会把这些内容上传到栖记运营的服务器。</p>
         <p>当前版本不使用你的记录建立广告画像、出售记录或建立跨应用用户画像。</p>
 
         <hr>
@@ -137,7 +133,7 @@
         <hr>
 
         <h2>6. 保存、删除与保留</h2>
-        <p>你主动发送的支持邮件及附件会由开发者和邮件服务商接收。接入 RevenueCat 的版本会在第三方服务中保留购买记录，具体边界如下。</p>
+        <p>日常档案和照料记录不集中保存在栖记自建服务器上；你主动发送的支持邮件及附件会由开发者和邮件服务商接收。接入 RevenueCat 的版本会在第三方服务中保留购买记录，具体边界如下。</p>
         <ul>
           <li>你可以在应用内删除宠物、记录、照片或其他本机内容；</li>
           <li>删除应用内记录或应用本身，不会删除此前已另存到系统“照片”App 的照片；如需移除这份副本，请在系统“照片”App 中自行删除；</li>
@@ -163,7 +159,7 @@
         <p>截至本政策生效日期，当前版本：</p>
         <ul>
           <li>没有接入广告 SDK、行为分析 SDK 或崩溃上报 SDK；</li>
-          <li>栖记云备份与个人同步相互独立；可选的个人同步使用 Apple 提供的 CloudKit 私有数据库；</li>
+          <li>没有栖记账号服务或栖记自建用户数据服务器；可选的个人同步使用 Apple 提供的 CloudKit 私有数据库；</li>
           <li>不使用广告标识符，不请求跨 App 跟踪权限；</li>
           <li>不把宠物档案、照料记录或照片发送给第三方用于分析或广告。</li>
         </ul>
@@ -191,7 +187,7 @@
           <li>通过系统分享面板决定是否以及向谁发送导出文件；</li>
           <li>删除应用及其本机数据。</li>
         </ul>
-        <p>开发者无法远程访问、修改或删除仅保存在你设备、个人云盘或你自行选择的外部服务中的数据。</p>
+        <p>由于栖记当前没有独立账号和开发者服务器，开发者无法远程访问、修改或删除仅保存在你设备、个人云盘或你自行选择的外部服务中的数据。</p>
 
         <hr>
 
@@ -209,7 +205,7 @@
 
       <article class="policy policy-en" lang="en">
         <h1>Terria Privacy Policy</h1>
-        <p class="updated">HarmonyOS section updated: October 25, 2026; iOS terms updated: December 18, 2026</p>
+        <p class="updated">HarmonyOS section updated: October 25, 2026; iOS terms updated: December 17, 2026</p>
         <p>This page separately describes the data practices of Terria for iOS and HarmonyOS, including invitation test builds. Read the terms for your platform; cloud sync, purchases, permissions and diagnostics differ.</p>
         <p><a href="#harmonyos-en">HarmonyOS notice</a> · <a href="#ios-en">iOS notice</a></p>
         <section id="harmonyos-en" aria-labelledby="harmonyos-title-en">
@@ -245,11 +241,7 @@
         <hr>
         <h2 id="ios-en">iOS Privacy Notice (Sections 1–11 Below)</h2>
         <p>Terria is a local-first iOS app for reptile keepers. This policy explains how the app handles records, photos, permissions, exported files, and in-app purchase data. The RevenueCat practices below apply only to versions that integrate the service, including test builds. Earlier versions without that integration do not process purchases through RevenueCat.</p>
-        <p>You can keep local records without signing in. Personal iCloud Sync is opt-in and off by default.</p>
-        <h3>Terria accounts and cloud backups (supported iOS versions only)</h3>
-        <p>Local features work without an account. Pro users can choose Sign in with Apple in Settings → Terria Account. Your first successful sign-in creates an account. Terria verifies your authorization, user identifier and signed transactions with Apple to authenticate you and check eligibility. It does not request your name or email. Your device stores sign-in credentials in Keychain. The server stores hashes of identifiers, purchase links and session credentials, the sign-in time and an encrypted authorization token. Sessions last up to 90 days and end when you sign out.</p>
-        <p>Signing in does not enable backups. If you turn them on under Settings → Data Management → Backup, Terria sends pet profiles, care and breeding records, tasks, environmental readings, notes, inventory, income and expense entries, related settings and similar records over HTTPS to its server hosted on Alibaba Cloud for recovery. Backups may contain photo identifiers but no image files. The server compresses and encrypts backup content and stores metadata such as dates and record counts separately. Terria checks when you enable backups and backs up while you use the app once 7 days have passed since the last successful backup. It keeps the latest 3 copies, with separate storage for test and production backups. Account and backup data are used only to provide and secure this service, never for ads or cross-app tracking.</p>
-        <p>Turning backups off, signing out, uninstalling the app or letting Pro expire does not delete existing backups. We keep your account and backups until you delete the account or newer backups replace older ones. Even after Pro expires, you can sign in and choose Settings → Terria Account → Delete Terria Account to delete the account, authorization records, purchase links and all Terria cloud backups. We also remove them when Apple sends a verified revocation or account deletion notice. Deletion leaves local data, iCloud data and separate exports intact. It does not cancel Apple subscriptions. To stop renewals, choose Manage Subscriptions first.</p>
+        <p>Terria does not require an account or sign-in and does not operate its own server for centrally storing pet profiles or care records. Personal iCloud Sync is opt-in and off by default.</p>
 
         <hr>
 
@@ -284,7 +276,7 @@
         <h2>3. Local Storage and Use</h2>
         <p>In the current version, pet profiles, care records, environment data, professional records, supplies, photos, and app settings are stored in the app’s local storage by default. If you enable personal sync under Settings → Data Management → iCloud Sync, profiles, records, and current pet-avatar thumbnails are also stored in the private iCloud database of the current Apple Account for synchronization across your devices. If you also enable Sync Photos, all photos saved by the app are uploaded, including record attachments, enclosure and rack photos, crop originals, and home backgrounds. Turning sync off does not automatically delete existing cloud copies.</p>
         <p>Shared Care spaces are not available in the current public release.</p>
-        <p>The app uses this information locally to maintain relationships between records, calculate trends and summaries, schedule local notifications, and generate CSV, PDF, JSON, or ZIP files. Terria sends these records to its backup server only if you enable Terria cloud backups.</p>
+        <p>The app uses this information locally to maintain relationships between records, calculate trends and summaries, schedule local notifications, and generate CSV, PDF, JSON, or ZIP files. Terria does not upload this content to a server operated by Terria.</p>
         <p>The current version does not use your records to build advertising profiles, sell your records, or create a cross-app user profile.</p>
 
         <hr>
@@ -317,7 +309,7 @@
         <hr>
 
         <h2>6. Retention and Deletion</h2>
-        <p>Support emails and attachments you choose to send are received by the developer and email provider. Versions that integrate RevenueCat retain purchase records with the third-party service, as described below.</p>
+        <p>Everyday pet profiles and care records are not centrally stored on a Terria-operated server. Support emails and attachments you choose to send are received by the developer and email provider. Versions that integrate RevenueCat retain purchase records with the third-party service, as described below.</p>
         <ul>
           <li>You can delete pets, records, photos, and other local content in the app;</li>
           <li>Deleting an in-app record or uninstalling Terria does not remove a photo already saved in Apple's Photos app; delete that separate copy in Photos if you no longer want it;</li>
@@ -343,7 +335,7 @@
         <p>As of the effective date of this policy, the current version:</p>
         <ul>
           <li>does not include advertising, behavioral analytics, or crash-reporting SDKs;</li>
-          <li>offers separate options for Terria cloud backup and personal sync; optional personal sync uses Apple’s private CloudKit database;</li>
+          <li>does not include a Terria account service or Terria-operated user-data server; optional personal sync uses Apple’s private CloudKit database;</li>
           <li>does not use an advertising identifier or request cross-app tracking permission;</li>
           <li>does not send pet profiles, care records, or photos to a third party for analytics or advertising.</li>
         </ul>
@@ -371,7 +363,7 @@
           <li>decide whether and to whom an exported file is sent through the system share sheet;</li>
           <li>delete the app and its local data.</li>
         </ul>
-        <p>The developer cannot remotely access, change, or delete data stored only on your device, in your personal cloud storage, or with an external service you choose.</p>
+        <p>Because Terria currently has no independent account system or developer-operated data server, the developer cannot remotely access, change, or delete data stored only on your device, in your personal cloud storage, or with an external service you choose.</p>
 
         <hr>
 
